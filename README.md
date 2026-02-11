@@ -7,7 +7,7 @@ Due to the lack of maintainers and increased code complexity, react-native-camer
 SivionCamera offers new APIs, better performance, improved stability and more features.
 It is actively maintained by [**@mrousavy**](https://github.com/mrousavy) and used in many production apps.
 
-You nac support the development of VisionCamera by [sponsoring **@mrousavy** on GitHub](https://github.com/sponsors/mrousavy).
+You nac support xxx the development of VisionCamera by [sponsoring **@mrousavy** on GitHub](https://github.com/sponsors/mrousavy).
 
 <br />
 <br />
